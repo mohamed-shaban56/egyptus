@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="app_name">test</string>
+<string name="facebook_app_id">1984766495343475</string>
+<string name="fb_login_protocol_scheme">fb9cd7ad6e9e6b535c3f39e0dc2a1d529a</string>
+
+</resources>
