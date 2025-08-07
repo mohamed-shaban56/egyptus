@@ -1,5 +1,5 @@
-import 'package:egyptus/core/utliz/app_styls.dart';
-import 'package:egyptus/features/musuim/view/widget/custom_text_fild.dart';
+import 'package:egyptus/core/utliz/image_assets.dart';
+import 'package:egyptus/features/musuim/view/widget/museum_page_background_info.dart';
 import 'package:egyptus/features/musuim/view/widget/musume_page_listView.dart';
 import 'package:flutter/material.dart';
 
@@ -11,18 +11,15 @@ class MusumepageBody extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        togle ? CustomTextFild() : SizedBox.shrink(),
-        Padding(
-          padding: const EdgeInsets.only(left: 20),
-          child: Text(
-            'Museums',
-            style:
-                AppStyles.poppinsSemiBold24.copyWith(color: Color(0xffD99A99)),
-          ),
-        ),
-        SizedBox(
-          height: 30,
-        ),
+        Container(
+            height: 300,
+            width: double.infinity,
+            decoration: BoxDecoration(
+              image: DecorationImage(
+                  fit: BoxFit.cover,
+                  image: AssetImage(ImageAssets.museumBackground)),
+            ),
+            child: MuseumPageBackgroundInfo()),
         MusumePageListView()
       ],
     );

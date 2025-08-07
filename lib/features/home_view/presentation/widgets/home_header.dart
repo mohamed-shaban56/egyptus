@@ -1,11 +1,19 @@
 import 'package:egyptus/core/utliz/app_styls.dart';
 import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/core/utliz/image_assets.dart';
+import 'package:egyptus/core/utliz/user_info.dart';
 import 'package:flutter/material.dart';
 
-class HomeHeader extends StatelessWidget {
+class HomeHeader extends StatefulWidget {
   const HomeHeader({super.key, required this.scaffoldKey});
   final GlobalKey<ScaffoldState> scaffoldKey;
+
+  @override
+  State<HomeHeader> createState() => _HomeHeaderState();
+}
+
+class _HomeHeaderState extends State<HomeHeader> {
+  Map<String, dynamic> userInfo = UserInfo.getUserInfo();
   @override
   Widget build(BuildContext context) {
     return Row(
@@ -19,7 +27,7 @@ class HomeHeader extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(left: 15),
               child: Text(
-                'Hellow, Mohamed',
+                'Hellow, ${userInfo['firstName']}',
                 style: AppStyles.inikaRegular16
                     .copyWith(color: Constant.mainColor, fontSize: 14),
               ),
@@ -37,7 +45,7 @@ class HomeHeader extends StatelessWidget {
         Spacer(),
         IconButton(
           onPressed: () {
-            scaffoldKey.currentState!.openDrawer();
+            widget.scaffoldKey.currentState!.openDrawer();
           },
           icon: Icon(
             Icons.menu,

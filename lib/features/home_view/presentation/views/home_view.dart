@@ -1,12 +1,13 @@
 import 'package:egyptus/core/utliz/app_styls.dart';
-import 'package:egyptus/features/home_view/presentation/manger/cubit/home_view_cubit.dart';
 
+import 'package:egyptus/features/home_view/presentation/manger/cubit/home_view_cubit.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/build_curved_navigationBar.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/custom_home_drawer.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/home_header.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/home_search_widget.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/list_view_item.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/our_services_widget.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 

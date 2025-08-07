@@ -1,3 +1,4 @@
+import 'package:egyptus/features/event/view/widgets/event_name_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_icon_class/font_awesome_icon_class.dart';
 
@@ -18,7 +19,7 @@ class EventDetailsLocationAndDate extends StatelessWidget {
             SizedBox(
               width: 10,
             ),
-            Text(location,
+            Text(clipeventTitle(name: location),
                 style: AppStyles.poppinsRegular14.copyWith(fontSize: 18)),
           ],
         ),

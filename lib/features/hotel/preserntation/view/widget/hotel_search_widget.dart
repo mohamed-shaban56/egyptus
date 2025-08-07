@@ -27,7 +27,11 @@ class _HotelSearchWidgetState extends State<HotelSearchWidget> {
           BlocProvider.of<HotelCubit>(context).getHotelData(value);
         },
         decoration: InputDecoration(
+          contentPadding: EdgeInsets.symmetric(vertical: 5, horizontal: 10),
+          filled: true,
+          fillColor: Colors.white,
           hintText: 'search',
+          suffixIcon: Icon(Icons.search),
           hintStyle: AppStyles.interRegular18,
           border: buildOutlineInputBorder(),
           enabledBorder: buildOutlineInputBorder(),

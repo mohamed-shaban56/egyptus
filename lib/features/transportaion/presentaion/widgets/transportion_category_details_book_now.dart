@@ -1,4 +1,7 @@
+import 'package:egyptus/core/show_messege.dart';
 import 'package:egyptus/core/utliz/app_styls.dart';
+import 'package:egyptus/core/utliz/constant.dart';
+// import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/core/utliz/user_info.dart';
 import 'package:egyptus/features/transportaion/presentaion/manger/book_transportation_cubit.dart';
 import 'package:egyptus/features/transportaion/presentaion/manger/book_transportation_state.dart';
@@ -76,13 +79,17 @@ class _TransportitionCategoryDetailsBookNowState
                             BookTransportationState>(
                           listener: (context, state) {
                             if (state is BookTransportationSuccess) {
-                              ScaffoldMessenger.of(context).showSnackBar(
-                                  SnackBar(
-                                      content: Text(
-                                          'success to book transportation')));
+                              showMessegeForUser(
+                                context: context,
+                                color: Colors.green,
+                                messege:
+                                    'You have successfully booked the transportation',
+                              );
                             } else if (state is BookTransportationFailure) {
-                              ScaffoldMessenger.of(context).showSnackBar(
-                                  SnackBar(content: Text(state.error)));
+                              showMessegeForUser(
+                                  context: context,
+                                  color: Colors.red,
+                                  messege: 'You failed to book transportation');
                             }
                           },
                           child: TextButton(
@@ -126,9 +133,9 @@ class _TransportitionCategoryDetailsBookNowState
           child: Text(
             'Book now',
             style: GoogleFonts.inter(
-                fontWeight: FontWeight.w600,
-                fontSize: 13,
-                color: Color(0xff020032)),
+                fontWeight: FontWeight.w800,
+                fontSize: 15,
+                color: Constant.mainColor),
           ),
         ),
       ),

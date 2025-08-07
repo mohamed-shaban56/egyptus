@@ -1,5 +1,5 @@
 import 'package:egyptus/core/utliz/app_styls.dart';
-import 'package:egyptus/core/utliz/image_assets.dart';
+import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/features/musuim/data/musum_model.dart';
 import 'package:egyptus/features/musuim/view/widget/musum_page_location.dart';
 import 'package:flutter/material.dart';
@@ -12,19 +12,26 @@ class MusumPageDetailInfo extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          clipName(musumModel.name, musumModel.name.length),
-          style: AppStyles.poppinsSemiBold24.copyWith(color: Colors.white),
+        FittedBox(
+          child: Text(
+            clipName(musumModel.name, musumModel.name.length),
+            style:
+                AppStyles.poppinsSemiBold24.copyWith(color: Constant.mainColor),
+          ),
         ),
         SizedBox(
           height: 10,
         ),
         Wrap(
           children: [
-            Text(
-              maxLines: 3,
-              musumModel.description,
-              style: AppStyles.poppinsBold16.copyWith(color: Color(0xffE6D99A)),
+            Opacity(
+              opacity: .6,
+              child: Text(
+                maxLines: 3,
+                musumModel.description,
+                style:
+                    AppStyles.poppinsBold16.copyWith(color: Constant.mainColor),
+              ),
             )
           ],
         ),
@@ -44,27 +51,30 @@ class MusumPageDetailInfo extends StatelessWidget {
               height: 56,
               width: 60,
               decoration: BoxDecoration(
-                  image: DecorationImage(
-                      image: AssetImage(
-                    ImageAssets.locationImage,
-                  )),
                   border: Border.all(
                     width: 2,
-                    color: Color(0xffE6D99A),
+                    color: Constant.mainColor,
                   ),
                   borderRadius: BorderRadius.circular(8)),
+              child: Center(
+                child: Icon(
+                  Icons.search,
+                  size: 30,
+                  color: Constant.mainColor,
+                ),
+              ),
             ),
           ),
           title: Text(
             'Location',
             style: AppStyles.poppinsSemiBold24
-                .copyWith(color: Colors.white, height: 1),
+                .copyWith(color: Constant.mainColor, height: 1),
           ),
           subtitle: Text(
-            'Lorem ipsum dolor. ',
+            musumModel.appAddress,
             style: AppStyles.poppinsBold16.copyWith(
                 fontWeight: FontWeight.w500,
-                color: Color(0xffE6D99A),
+                color: Constant.mainColor,
                 height: 1.5),
           ),
         )

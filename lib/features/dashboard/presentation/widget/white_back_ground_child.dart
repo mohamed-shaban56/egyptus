@@ -1,6 +1,7 @@
 import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/features/dashboard/presentation/widget/card_section2.dart';
 import 'package:egyptus/features/dashboard/presentation/widget/card_seection1.dart';
+import 'package:egyptus/features/guide/data/model/book_guide_model.dart';
 // import 'package:egyptus/features/event/data/model/get_event_booked_model.dart';
 // import 'package:egyptus/features/guide/data/model/book_guide_model.dart';
 // import 'package:egyptus/features/transportaion/data/models/booked_transportation_model.dart';
@@ -26,25 +27,51 @@ class WhiteBackGroundChild extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(10),
               child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   CardSection1(
                     tempid: id,
                     Bookid: data.id,
                   ),
                   Divider(
-                    endIndent: 30,
-                    indent: 30,
+                    endIndent: 20,
+                    indent: 15,
                   ),
-                  Text(
-                    clipName(name: data.name, length: data.name.length),
-                    style: GoogleFonts.inter(
-                        fontSize: 20,
-                        fontWeight: FontWeight.w600,
-                        color: Constant.mainColor),
+                  Padding(
+                    padding: const EdgeInsets.only(left: 20),
+                    child: data is BookGuideModel
+                        ? Row(
+                            children: [
+                              Text(
+                                data.firstname,
+                                style: GoogleFonts.inter(
+                                    fontSize: 20,
+                                    fontWeight: FontWeight.w600,
+                                    color: Constant.mainColor),
+                              ),
+                              SizedBox(
+                                width: 7,
+                              ),
+                              Text(
+                                data.lastname,
+                                style: GoogleFonts.inter(
+                                    fontSize: 20,
+                                    fontWeight: FontWeight.w600,
+                                    color: Constant.mainColor),
+                              ),
+                            ],
+                          )
+                        : Text(
+                            clipName(name: data.name, length: data.name.length),
+                            style: GoogleFonts.inter(
+                                fontSize: 20,
+                                fontWeight: FontWeight.w600,
+                                color: Constant.mainColor),
+                          ),
                   ),
                   Divider(
-                    endIndent: 30,
-                    indent: 30,
+                    endIndent: 20,
+                    indent: 15,
                   ),
                   Padding(
                     padding: const EdgeInsets.only(left: 20),

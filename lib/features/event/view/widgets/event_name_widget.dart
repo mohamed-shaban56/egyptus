@@ -1,4 +1,5 @@
 import 'package:egyptus/core/utliz/app_styls.dart';
+import 'package:egyptus/core/utliz/constant.dart';
 import 'package:flutter/material.dart';
 
 class EventNameWidget extends StatefulWidget {
@@ -16,6 +17,11 @@ class _EventNameWidgetState extends State<EventNameWidget> {
   Widget build(BuildContext context) {
     return Row(
       children: [
+        Text(
+          clipeventTitle(name: widget.name),
+          style: AppStyles.poppinsBold24
+              .copyWith(fontSize: 17, color: Constant.mainColor),
+        ),
         Spacer(),
         Container(
           decoration: BoxDecoration(
@@ -44,5 +50,14 @@ class _EventNameWidgetState extends State<EventNameWidget> {
         )
       ],
     );
+  }
+}
+
+String clipeventTitle({required String name}) {
+  List<String> words = name.trim().split(" ");
+  if (words.length <= 4) {
+    return words.join(" ");
+  } else {
+    return words.sublist(0, 3).join(" ");
   }
 }

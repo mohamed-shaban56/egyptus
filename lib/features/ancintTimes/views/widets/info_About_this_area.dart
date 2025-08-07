@@ -15,7 +15,7 @@ class infoAboutThisArea extends StatelessWidget {
           child: Wrap(
             children: [
               Text(
-                maxLines: 5,
+                maxLines: 6,
                 description,
                 style:
                     AppStyles.inikaRegular16.copyWith(color: Color(0xffEBD778)),

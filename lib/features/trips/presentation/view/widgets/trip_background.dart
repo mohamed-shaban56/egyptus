@@ -13,10 +13,6 @@ class TripsBackground extends StatelessWidget {
       height: 300,
       width: double.infinity,
       decoration: BoxDecoration(
-          // borderRadius: BorderRadius.only(
-          //   bottomLeft: Radius.circular(20),
-          //   bottomRight: Radius.circular(20),
-          // ),
           image: DecorationImage(
               fit: BoxFit.cover,
               image: AssetImage(ImageAssets.tripsBackground))),

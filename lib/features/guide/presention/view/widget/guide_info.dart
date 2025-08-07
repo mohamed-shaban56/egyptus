@@ -27,36 +27,32 @@ class GuideInfo extends StatelessWidget {
                 style: AppStyles.robotoRegular20.copyWith(fontSize: 15)),
           ],
         ),
-        SizedBox(
-          width: 5,
-        ),
         Row(
           children: [
+            Icon(
+              Icons.star,
+              color: Colors.yellow,
+            ),
+            SizedBox(
+              width: 2,
+            ),
+            Icon(
+              Icons.star,
+              color: Colors.yellow,
+            ),
+            SizedBox(
+              width: 2,
+            ),
+            Icon(
+              Icons.star,
+              color: Colors.yellow,
+            ),
+            SizedBox(
+              width: 4,
+            ),
             Text(
               clipRate(rate),
               style: AppStyles.poppinsBold16,
-            ),
-            // Spacer(),
-            SizedBox(
-              width: 8,
-            ),
-            Icon(
-              Icons.star,
-              color: Colors.yellow,
-            ),
-            SizedBox(
-              width: 2,
-            ),
-            Icon(
-              Icons.star,
-              color: Colors.yellow,
-            ),
-            SizedBox(
-              width: 2,
-            ),
-            Icon(
-              Icons.star,
-              color: Colors.yellow,
             ),
           ],
         ),

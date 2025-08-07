@@ -13,7 +13,7 @@ class AboutUsProjectListview extends StatelessWidget {
       height: 400,
       width: double.infinity,
       decoration: BoxDecoration(
-          color: Color(0xffD9D9D9), borderRadius: BorderRadius.circular(20)),
+          color: Color(0xffEBD778), borderRadius: BorderRadius.circular(20)),
       child: Padding(
         padding: const EdgeInsets.only(top: 10, left: 15),
         child: Column(

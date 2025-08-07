@@ -1,5 +1,6 @@
 import 'dart:developer';
 
+import 'package:egyptus/core/show_messege.dart';
 import 'package:egyptus/core/utliz/app_styls.dart';
 import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/core/utliz/user_info.dart';
@@ -20,54 +21,20 @@ class EventDetailsButton extends StatelessWidget {
     return BlocListener<BookEventCubit, BookEventState>(
       listener: (context, state) {
         if (state is BookEventStateFauilure) {
-          ScaffoldMessenger.of(context)
-              .showSnackBar(SnackBar(content: Text(state.error)));
-          log('id is $id  and error is ${state.error}');
+          showMessegeForUser(
+            context: context,
+            color: Colors.red,
+            messege: state.error,
+          );
         } else if (state is BookEventStateSuccess) {
-          ScaffoldMessenger.of(context)
-              .showSnackBar(SnackBar(content: Text('success to book event')));
+          showMessegeForUser(
+              context: context,
+              color: Colors.green,
+              messege: 'You have successfully booked the event');
         }
       },
       child: GestureDetector(
         onTap: () async {
-          // Get.dialog(AlertDialog(
-          //   title: Text('payment'),
-          // ));
-          // showModalBottomSheet(
-          //   context: context,
-          //   builder: (context) => Container(
-          //       height: 190,
-          //       width: double.infinity,
-          //       decoration: BoxDecoration(
-          //         color: Colors.white,
-          //         borderRadius: BorderRadius.circular(15),
-          //       ),
-          //       child: Column(
-          //         children: [
-          //           SizedBox(
-          //             height: 30,
-          //           ),
-          //           Text(
-          //             'Pay with Paymob',
-          //             style: AppStyles.poppinsSemiBold24,
-          //           ),
-          //           SizedBox(
-          //             height: 20,
-          //           ),
-          //           Container(
-          //             height: 65,
-          //             width: 170,
-          //             decoration: BoxDecoration(
-          //                 border: Border.all(),
-          //                 borderRadius: BorderRadius.circular(16),
-          //                 image: DecorationImage(
-          //                     fit: BoxFit.cover,
-          //                     image: AssetImage(ImageAssets.paymobImage))),
-          //           )
-          //         ],
-          //       )),
-          // );
-
           String token = '';
           Map<String, dynamic> userInfo = UserInfo.getUserInfo();
 

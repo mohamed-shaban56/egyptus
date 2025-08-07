@@ -1,5 +1,6 @@
 import 'dart:developer';
 
+import 'package:egyptus/core/show_messege.dart';
 import 'package:egyptus/core/utliz/app_styls.dart';
 import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/core/utliz/user_info.dart';
@@ -103,13 +104,17 @@ class _TransportationPageState extends State<TransportationPage> {
                           BookTransportationState>(
                     listener: (context, state) {
                       if (state is BookTransportationFailure) {
-                        ScaffoldMessenger.of(context)
-                            .showSnackBar(SnackBar(content: Text(state.error)));
-                        log(state.error);
+                        showMessegeForUser(
+                            context: context,
+                            color: Colors.red,
+                            messege: 'You failed to book transportation');
                       } else if (state is BookTransportationSuccess) {
-                        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                            content: Text('success to book transportation')));
-                        log('success to book transportation');
+                        showMessegeForUser(
+                          context: context,
+                          color: Colors.green,
+                          messege:
+                              'You have successfully booked the transportation',
+                        );
                       }
                     },
                     child: SelectBottom(

@@ -10,17 +10,15 @@ class CategoryDetailsItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Column(
-        children: [
-          ContainerSection1(
-            image: tripeModel.imgeauarl,
-          ),
-          ContainerSection2(
-            tripeModel: tripeModel,
-          )
-        ],
-      ),
+    return Column(
+      children: [
+        ContainerSection1(
+          image: tripeModel.imgeauarl,
+        ),
+        ContainerSection2(
+          tripeModel: tripeModel,
+        )
+      ],
     );
   }
 }

@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:egyptus/core/utliz/app_styls.dart';
 import 'package:egyptus/features/event/data/model/event_model.dart';
 import 'package:flutter/material.dart';
@@ -22,6 +20,7 @@ class EventDetails extends StatelessWidget {
               child: Container(
             decoration: BoxDecoration(
                 image: DecorationImage(
+                    fit: BoxFit.cover,
                     image: NetworkImage(
                         "https://egyptos.runasp.net/${eventModel.insideImage}")),
                 borderRadius: BorderRadius.circular(24)),
@@ -40,20 +39,6 @@ class EventDetails extends StatelessWidget {
                           color: Colors.white,
                         )),
                   ),
-                  SizedBox(
-                    height: 50,
-                  ),
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(3),
-                    child: BackdropFilter(
-                      filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
-                      child: Text(
-                        eventModel.name,
-                        style: AppStyles.poppinsMedum20
-                            .copyWith(color: Colors.white),
-                      ),
-                    ),
-                  )
                 ],
               ),
             ),

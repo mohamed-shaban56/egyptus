@@ -16,8 +16,11 @@ class CustomTextFild extends StatelessWidget {
           BlocProvider.of<MusumCubit>(context).getMusumData(data);
         },
         decoration: InputDecoration(
-          hintText: 'enter the location',
-          hintStyle: TextStyle(color: Colors.white),
+          contentPadding: EdgeInsets.symmetric(vertical: 5, horizontal: 13),
+          filled: true,
+          fillColor: Colors.white,
+          suffixIcon: Icon(Icons.search),
+          hintText: 'Look for museums',
           border: buildOutlineBorder(),
           enabledBorder: buildOutlineBorder(),
           focusedBorder: buildOutlineBorder(),

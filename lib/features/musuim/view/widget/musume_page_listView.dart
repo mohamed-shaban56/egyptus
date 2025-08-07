@@ -23,14 +23,16 @@ class MusumePageListView extends StatelessWidget {
           return Expanded(
             child: GridView.builder(
               gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 2,
+                  crossAxisCount: 1,
                   crossAxisSpacing: 0,
                   mainAxisSpacing: 2,
-                  childAspectRatio: 143 / 200),
+                  childAspectRatio: 200 / 75),
               itemCount: state.musum.length,
-              itemBuilder: (context, index) => MusumPageItem(
-                musumModel: state.musum[index],
-                governMent: gavernarote[index],
+              itemBuilder: (context, index) => Padding(
+                padding: const EdgeInsets.only(bottom: 20),
+                child: MusumPageItem(
+                  musumModel: state.musum[index],
+                ),
               ),
             ),
           );
@@ -43,27 +45,27 @@ class MusumePageListView extends StatelessWidget {
   }
 }
 
-List<String> gavernarote = [
-  'Alexand',
-  'Cairo',
-  'Cairo',
-  'Cairo',
-  'Luxor',
-  'Aswan',
-  'Suez',
-  'Red See',
-  'Cairo',
-  'Alexand',
-  'Suez',
-  'Cairo',
-  'Cairo',
-  'Cairo',
-  'Cairo',
-  'Asswan',
-  'Giza',
-  'Cairo',
-  'Cairo',
-  'South si..',
-  'Kafr el sh.',
-  'Cairo'
-];
+// List<String> gavernarote = [
+//   'Alexand',
+//   'Cairo',
+//   'Cairo',
+//   'Cairo',
+//   'Luxor',
+//   'Aswan',
+//   'Suez',
+//   'Red See',
+//   'Cairo',
+//   'Alexand',
+//   'Suez',
+//   'Cairo',
+//   'Cairo',
+//   'Cairo',
+//   'Cairo',
+//   'Asswan',
+//   'Giza',
+//   'Cairo',
+//   'Cairo',
+//   'South si..',
+//   'Kafr el sh.',
+//   'Cairo'
+// ];

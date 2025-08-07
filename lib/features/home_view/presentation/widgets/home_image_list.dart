@@ -2,21 +2,6 @@ import 'package:egyptus/core/utliz/image_assets.dart';
 import 'package:egyptus/features/home_view/data/home_model.dart';
 import 'package:egyptus/features/home_view/data/our_services_model.dart';
 
-final List<HomeModel> homeItemData = [
-  HomeModel(image: ImageAssets.homeTripe, title: 'Trips'),
-  HomeModel(
-    image: ImageAssets.homeArtificts,
-    title: 'Artifacts',
-  ),
-  HomeModel(
-    image: ImageAssets.homeEvent,
-    title: 'Events',
-  ),
-  HomeModel(
-    image: ImageAssets.homeMusum,
-    title: 'Museums',
-  ),
-];
 final List<HomeModel> allhomeItemData = [
   HomeModel(image: ImageAssets.homeTripe, title: 'Trips'),
   HomeModel(
@@ -28,16 +13,16 @@ final List<HomeModel> allhomeItemData = [
     title: 'Events',
   ),
   HomeModel(
-    image: ImageAssets.homeMusum,
+    image: ImageAssets.museumBackground,
     title: 'Museums',
   ),
   HomeModel(
-    image: ImageAssets.homeLegend,
+    image: ImageAssets.legendCategory,
     title: 'Legends',
   ),
   HomeModel(
     image: ImageAssets.homeAncientTime,
-    title: 'Ancient Times',
+    title: 'Epochs',
   ),
 ];
 List<OurServicesModel> ourServicesList = [

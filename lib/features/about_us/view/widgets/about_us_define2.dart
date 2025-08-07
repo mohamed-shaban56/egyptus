@@ -15,7 +15,7 @@ class AboutUsDefine2 extends StatelessWidget {
       children: [
         Container(
           decoration: BoxDecoration(
-              color: Color(0xffD9D9D9),
+              color: Color(0xffEBD778),
               borderRadius: BorderRadius.only(
                   bottomRight: Radius.circular(40),
                   topLeft: Radius.circular(13),
@@ -35,8 +35,8 @@ class AboutUsDefine2 extends StatelessWidget {
           ),
         ),
         Positioned(
-          top: -10,
-          right: 0,
+          top: -6,
+          right: -3,
           child: Transform.rotate(
             angle: 0.1,
             child: Container(

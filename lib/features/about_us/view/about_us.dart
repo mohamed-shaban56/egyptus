@@ -19,7 +19,7 @@ class AboutUs extends StatelessWidget {
             },
             icon: Icon(
               Icons.arrow_back,
-              color: Colors.white,
+              color: Color(0xffFFFDD0),
             )),
         title: Row(
           children: [

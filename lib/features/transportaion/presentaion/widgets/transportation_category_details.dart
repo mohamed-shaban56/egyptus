@@ -75,7 +75,7 @@ class TransportationCategoryDetails extends StatelessWidget {
                       child: ListView.builder(
                           itemCount: filterData.length,
                           itemBuilder: (context, index) => Padding(
-                                padding: const EdgeInsets.only(bottom: 15),
+                                padding: const EdgeInsets.only(bottom: 25),
                                 child: TransportionCategoryDetailsItem(
                                   categotyData: filterData[index],
                                 ),

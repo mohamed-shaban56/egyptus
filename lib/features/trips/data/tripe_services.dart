@@ -4,7 +4,8 @@ import 'package:egyptus/features/trips/data/models/tripe_model.dart';
 class TripeServices {
   Future<List<TripeModel>> getTripeFromServer() async {
     Map<String, dynamic> jsonData = await TripeApi().get(
-        url: 'https://egyptus-node.up.railway.app/api/trips?page=1&limit=100');
+        url:
+            'https://egyptus-node-production.up.railway.app/api/trips?page=1&limit=100');
 
     List<dynamic> collectionData = jsonData['data'];
     List<TripeModel> tripeInfo = [];

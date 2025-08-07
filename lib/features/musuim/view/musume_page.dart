@@ -1,4 +1,3 @@
-import 'package:egyptus/core/utliz/constant.dart';
 import 'package:egyptus/features/musuim/manger/cubit/musum_cubit.dart';
 import 'package:egyptus/features/musuim/view/widget/musume_page_body.dart';
 import 'package:flutter/material.dart';
@@ -19,33 +18,7 @@ class _MusumePageState extends State<MusumePage> {
     return BlocProvider(
       create: (context) => MusumCubit()..getMusumData(),
       child: Scaffold(
-        backgroundColor: Constant.mainColor,
-        appBar: AppBar(
-          leading: IconButton(
-              onPressed: () {
-                Navigator.pop(context);
-              },
-              icon: Icon(
-                Icons.arrow_back,
-                color: Colors.white,
-              )),
-
-          backgroundColor: Constant.mainColor,
-          actions: [
-            IconButton(
-                onPressed: () {
-                  setState(() {
-                    toggle = !toggle;
-                  });
-                },
-                icon: Icon(
-                  Icons.search,
-                  size: 27,
-                  color: Color(0xffD99A99),
-                ))
-          ],
-          // leading: Image.asset(ImageAssets.musumeDrawer),
-        ),
+        backgroundColor: Color(0xFFEEEEEE),
         body: MusumepageBody(
           togle: toggle,
         ),

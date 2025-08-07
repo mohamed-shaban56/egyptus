@@ -88,8 +88,7 @@ class ImageAssets {
   static const homeMusum =
       "asset/image/homeImage/صورة واتساب بتاريخ 2025-05-02 في 04.15.21_0a376337.jpg";
   static const homeLegend = "asset/image/homeImage/legend.jpg";
-  static const homeAncientTime =
-      "asset/image/homeImage/pexels-yelenaodintsova-10556716.jpg";
+  static const homeAncientTime = "asset/image/homeImage/ancientTime.jpg";
 
   static const homeEventName = "asset/image/homeImage/Group 3.png";
   static const homeArtifictsName = "asset/image/homeImage/Group 3 (1).png";
@@ -97,7 +96,7 @@ class ImageAssets {
   static const homeLegendName = "asset/image/homeImage/legend.jpg";
   static const homeAncientTimeName = "asset/image/homeImage/Ancient Times.png";
 
-  static const homeOurServices = 'asset/image/homeImage/ourServices.jpg';
+  static const homeOurServices = 'asset/image/homeImage/ourService.jpg';
   static const userProfileEvent = 'asset/image/pexels-mgshotz-31852566.jpg';
   static const userProfileTransport =
       'asset/image/pexels-josh-hild-1270765-3480390.jpg';
@@ -108,4 +107,15 @@ class ImageAssets {
   static const ourservicesTransport = 'asset/image/homeImage/Avatar (1).png';
   static const ourservicesHotel = 'asset/image/homeImage/Avatar (2).png';
   static const ourservicesGuide = 'asset/image/homeImage/Avatar (3).png';
+
+  static const hotelBackground =
+      'asset/image/Egypt-hidden-gems-isabellaaroundtheworld---Travel-Blog 1.png';
+  static const museumBackground = 'asset/image/museum_background.jpg';
+
+  static const legendCategory = 'asset/image/legend.jpg';
+
+  static const appLogo =
+      'asset/image/Egyptus Tourism Logo - Flat Vector with Friendly Vibe.png';
+
+  static const authLogo = 'asset/image/egypt.png';
 }

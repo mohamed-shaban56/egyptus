@@ -19,15 +19,15 @@ class TransportationCategorydetailsInfo extends StatelessWidget {
               style: GoogleFonts.inter(
                   fontWeight: FontWeight.w600,
                   fontSize: 14,
-                  color: Color(0xff616060),
-                  height: 3.2),
+                  color: Colors.white,
+                  height: 2.2),
             ),
             Text(
               "${transportitionCategoryinfo.capacity}",
               style: GoogleFonts.inter(
                   fontWeight: FontWeight.w600,
                   fontSize: 13,
-                  color: Colors.white),
+                  color: Color(0xff949494)),
             ),
           ],
         ),
@@ -38,55 +38,40 @@ class TransportationCategorydetailsInfo extends StatelessWidget {
               style: GoogleFonts.inter(
                   fontWeight: FontWeight.w600,
                   fontSize: 14,
-                  color: Color(0xff616060),
-                  height: 3.2),
+                  color: Colors.white,
+                  height: 2.2),
             ),
             Text(
               "${transportitionCategoryinfo.quantity}",
               style: GoogleFonts.inter(
                   fontWeight: FontWeight.w600,
                   fontSize: 13,
-                  color: Colors.white),
+                  color: Color(0xff949494)),
             ),
           ],
         ),
-        transportitionCategoryinfo.isAvailable
-            ? Text(
-                "Available",
-                style: GoogleFonts.inter(
-                    fontWeight: FontWeight.w700,
-                    fontSize: 24,
-                    color: Colors.white,
-                    height: 2),
-              )
-            : Text(
-                "NotAvilable",
-                style: GoogleFonts.inter(
-                    fontWeight: FontWeight.w700,
-                    fontSize: 24,
-                    color: Colors.white,
-                    height: 2),
-              ),
-        Row(
-          children: [
-            Text(
-              r"$",
-              style: TextStyle(color: Colors.white, fontSize: 24),
-            ),
-            Text(
-              " ${transportitionCategoryinfo.price}",
-              style: GoogleFonts.inter(
-                  fontWeight: FontWeight.w700,
-                  fontSize: 24,
-                  color: Colors.white,
-                  height: 2),
-            ),
-          ],
-        ),
+        // transportitionCategoryinfo.isAvailable
+        //     ? Text(
+        //         "Available",
+        //         style: GoogleFonts.inter(
+        //             fontWeight: FontWeight.w700,
+        //             fontSize: 24,
+        //             color: Colors.white,
+        //             height: 2),
+        //       )
+        //     : Text(
+        //         "NotAvilable",
+        //         style: GoogleFonts.inter(
+        //             fontWeight: FontWeight.w700,
+        //             fontSize: 24,
+        //             color: Colors.white,
+        //             height: 2),
+        //       ),
         SizedBox(
-          height: 40,
+          height: 20,
         )
       ],
     );
   }
 }
+// Color(0xff616060)

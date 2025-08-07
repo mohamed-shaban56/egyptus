@@ -13,12 +13,12 @@ class EventPageHeader extends StatelessWidget {
       children: [
         Text(
           'Events',
-          style: AppStyles.poppinsSemiBold32.copyWith(color: Color(0xffD99ACC)),
+          style: AppStyles.poppinsSemiBold32.copyWith(color: Color(0xffE6D99A)),
         ),
         Text(
           'Discover our Events',
           style: AppStyles.poppinsSemiBold24
-              .copyWith(fontWeight: FontWeight.w500, color: Color(0xffD99ACC)),
+              .copyWith(fontWeight: FontWeight.w500, color: Color(0xffE6D99A)),
         ),
       ],
     );

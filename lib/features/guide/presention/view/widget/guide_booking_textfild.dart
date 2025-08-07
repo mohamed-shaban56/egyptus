@@ -60,7 +60,7 @@ class _GuideBookingTextfildState extends State<GuideBookingTextfild> {
 
   OutlineInputBorder BuildoutLineinputBorder() {
     return OutlineInputBorder(
-      borderRadius: BorderRadius.circular(8),
+      borderRadius: BorderRadius.circular(20),
     );
   }
 }

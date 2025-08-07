@@ -38,7 +38,7 @@ class GuideCubit extends Cubit<GuideState> {
       List<GuideModel> filterExpertice = [];
       filterExpertice = guideData
           .where(
-            (item) => item.experience > 5,
+            (item) => item.experience > 3,
           )
           .toList();
       emit(GuideStateSuccess(guideData: filterExpertice));

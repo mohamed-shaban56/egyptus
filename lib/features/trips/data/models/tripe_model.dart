@@ -6,11 +6,13 @@ class TripeModel {
   final String tripeType;
   final String date;
   final String desc;
+  final num id;
   TripeModel(
       {required this.adress,
       required this.date,
       required this.desc,
       required this.imgeauarl,
+      required this.id,
       required this.name,
       required this.price,
       required this.tripeType});
@@ -24,6 +26,7 @@ class TripeModel {
         imgeauarl: area['ImageUrl'],
         name: area['Name'],
         price: jsonData['Price'],
-        tripeType: area['AreaTypes']['Name']);
+        tripeType: area['AreaTypes']['Name'],
+        id: jsonData['Id']);
   }
 }

@@ -35,7 +35,7 @@ class buildListViewItem extends StatelessWidget {
           case 'Legends':
             Navigator.pushNamed(context, LegendPage.id);
             break;
-          case 'Ancient Times':
+          case 'Epochs':
             Navigator.pushNamed(context, AnicentTimes.id);
             break;
         }
@@ -47,16 +47,24 @@ class buildListViewItem extends StatelessWidget {
             borderRadius: BorderRadius.circular(20),
             image: DecorationImage(
                 fit: BoxFit.cover, image: AssetImage(homeModel.image))),
-        child: Center(
-          child: Padding(
-            padding: EdgeInsets.only(
-                left: homeModel.title == 'Ancient Times' ? 20 : 0),
-            child: Text(
-              homeModel.title,
-              style: AppStyles.poppinsMedum32
-                  .copyWith(color: Color(0xffF8F8F0), fontSize: 28),
+        child: Stack(
+          children: [
+            Positioned(
+              top: 40,
+              left: homeModel.title == "Trips"
+                  ? 40
+                  : homeModel.title == "Museums"
+                      ? 10
+                      : 25,
+              child: FittedBox(
+                child: Text(
+                  homeModel.title,
+                  style: AppStyles.poppinsMedum32
+                      .copyWith(color: Color(0xffF8F8F0), fontSize: 28),
+                ),
+              ),
             ),
-          ),
+          ],
         ),
       ),
     );

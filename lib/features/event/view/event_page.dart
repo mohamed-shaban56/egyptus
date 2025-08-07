@@ -49,17 +49,15 @@ class _EventPageState extends State<EventPage> {
     return BlocProvider(
       create: (context) => EventCubit()..getEventData(),
       child: Scaffold(
-        resizeToAvoidBottomInset:
-            false, // مهم لو انت مش عايز الشاشة تتحرك مع الكيبورد
+        resizeToAvoidBottomInset: false,
         body: Stack(
           children: [
             SingleChildScrollView(
               child: ConstrainedBox(
                 constraints: BoxConstraints(
-                  minHeight: height, // 👈 هنا السحر
+                  minHeight: height,
                 ),
                 child: IntrinsicHeight(
-                  // 👈 يخلي الكولم يتمدد طبيعي
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [

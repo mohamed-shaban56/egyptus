@@ -14,11 +14,12 @@ class OurServicesWidget extends StatelessWidget {
         Navigator.pushNamed(context, OurServices.id);
       },
       child: Container(
-        height: 180,
+        height: 200,
         width: double.infinity,
         decoration: BoxDecoration(
             image: DecorationImage(
                 fit: BoxFit.cover,
+                alignment: Alignment.centerRight,
                 image: AssetImage(ImageAssets.homeOurServices)),
             borderRadius: BorderRadius.circular(20)),
       ),

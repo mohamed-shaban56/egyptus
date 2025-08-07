@@ -27,8 +27,8 @@ class whiteBackGround extends StatelessWidget {
         child: BlocConsumer<GetBookedDataCubit, GetBookedDataState>(
           listener: (context, state) {
             if (state is GetBookedDataFailure) {
-              ScaffoldMessenger.of(context)
-                  .showSnackBar(SnackBar(content: Text(state.error)));
+              ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(content: Text('All Items are deledted')));
             }
           },
           builder: (context, state) {

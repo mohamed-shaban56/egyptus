@@ -31,7 +31,7 @@ class EventPageSection1 extends StatelessWidget {
                 },
                 icon: Icon(
                   Icons.arrow_back,
-                  color: Color(0xffD99ACC),
+                  color: Color(0xffE6D99A),
                 )),
             SizedBox(
               height: 10,
@@ -47,7 +47,7 @@ class EventPageSection1 extends StatelessWidget {
             Text(
               'Upcoming Events',
               style:
-                  AppStyles.poppinsMedum20.copyWith(color: Color(0xffD99ACC)),
+                  AppStyles.poppinsMedum20.copyWith(color: Color(0xffE6D99A)),
             )
           ],
         ),

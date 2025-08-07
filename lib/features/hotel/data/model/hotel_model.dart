@@ -1,6 +1,6 @@
 class HotelModel {
   final String name;
-  final String locationName;
+  final String location;
   final String adress;
   final num rate;
   final num price;
@@ -11,7 +11,7 @@ class HotelModel {
   final num late;
   final num long;
   HotelModel(
-      {required this.locationName,
+      {required this.location,
       required this.faceBook,
       required this.phone,
       required this.name,
@@ -24,7 +24,7 @@ class HotelModel {
       required this.wbsite});
   factory HotelModel.fromJson({required dynamic jsonData}) {
     return HotelModel(
-        locationName: jsonData['locationName'],
+        location: jsonData['locationName'],
         faceBook: jsonData['facebook'],
         phone: jsonData['phoneNumber'],
         name: jsonData['name'],

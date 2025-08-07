@@ -29,15 +29,13 @@ class CardSection1 extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceAround,
       children: [
-        CircleAvatar(
-          backgroundImage: AssetImage(
-            'asset/image/fhfh.png',
-          ),
-        ),
         Text(
           TypeOfbook,
           style: AppStyles.poppinsBold16
-              .copyWith(fontSize: 14, color: Constant.mainColor),
+              .copyWith(fontSize: 20, color: Constant.mainColor),
+        ),
+        SizedBox(
+          width: 10,
         ),
         ElevatedButton(
             style: ElevatedButton.styleFrom(backgroundColor: Colors.red),

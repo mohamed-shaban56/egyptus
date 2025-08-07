@@ -1,10 +1,10 @@
 import 'package:curved_navigation_bar/curved_navigation_bar.dart';
-
+import 'package:egyptus/features/chat/view/chat_boot_view.dart';
+import 'package:egyptus/features/home_view/presentation/views/favorite_page.dart';
 import 'package:egyptus/features/home_view/presentation/widgets/curved_navigation_bar_item.dart';
 import 'package:egyptus/features/news/presentation/view/news_page.dart';
 import 'package:egyptus/features/userProfile/presentation/view/user_profile.dart';
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 class BuidCurvedNaviagationBar extends StatelessWidget {
   const BuidCurvedNaviagationBar({
@@ -27,6 +27,10 @@ class BuidCurvedNaviagationBar extends StatelessWidget {
             icon: Icons.newspaper,
           ),
           CurvedNavigationItem(
+            title: 'Favorite',
+            icon: Icons.favorite,
+          ),
+          CurvedNavigationItem(
             title: 'Account',
             icon: Icons.person,
           ),
@@ -36,13 +40,14 @@ class BuidCurvedNaviagationBar extends StatelessWidget {
           )
         ],
         onTap: (index) {
-          if (index == 3) {
-            launchUrl(
-                Uri.parse("https://chat.whatsapp.com/CgUFMdXK6ifD7NdkJrAdWp"));
-          } else if (index == 2) {
+          if (index == 4) {
+            Navigator.pushNamed(context, ChatBootView.id);
+          } else if (index == 3) {
             Navigator.pushNamed(context, UserProfile.id);
           } else if (index == 1) {
             Navigator.pushNamed(context, NewsPage.id);
+          } else if (index == 2) {
+            Navigator.pushNamed(context, FavoritePage.id);
           }
         },
       ),

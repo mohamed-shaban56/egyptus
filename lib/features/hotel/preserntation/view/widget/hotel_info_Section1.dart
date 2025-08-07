@@ -16,7 +16,7 @@ class HotelInfoSection1 extends StatelessWidget {
         ClipRRect(
           borderRadius: BorderRadius.circular(3),
           child: BackdropFilter(
-            filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
+            filter: ImageFilter.blur(sigmaX: 2, sigmaY: 2),
             child: Container(
               decoration:
                   BoxDecoration(borderRadius: BorderRadius.circular(16)),
@@ -45,7 +45,7 @@ class HotelInfoSection1 extends StatelessWidget {
                         SizedBox(
                           width: 5,
                         ),
-                        Text(hotelModel.locationName,
+                        Text(hotelModel.location,
                             style: AppStyles.poppinsRegular12
                                 .copyWith(color: Color(0xffFFFFFF))),
                       ],
@@ -60,7 +60,7 @@ class HotelInfoSection1 extends StatelessWidget {
         ClipRRect(
           borderRadius: BorderRadius.circular(3),
           child: BackdropFilter(
-            filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
+            filter: ImageFilter.blur(sigmaX: 2, sigmaY: 2),
             child: Container(
               width: 100,
               height: 56,
